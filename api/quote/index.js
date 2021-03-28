@@ -8,6 +8,7 @@ const quotes = [
   'Siempre parece imposible hasta que esta hecho.',
   'Deja que tu energia positiva inspire confianza en los demas.',
   'Lo mejor esta por venir.',
+  'La hora mas oscura es la que antecede al alba',
   'You\'re capable of more than you can even dream.',
   'Mereces lo mejor.',
   'Keep going, you\'re doing well.',
