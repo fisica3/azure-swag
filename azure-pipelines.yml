@@ -16,6 +16,6 @@ stages:
       inputs:
         app_location: '/'
         api_location: 'api'
-        routes_location: '/public'
+      #  routes_location: '/public'
       env: 
         azure_static_web_apps_api_token: $(deployment_token)
